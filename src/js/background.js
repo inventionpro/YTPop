@@ -15,6 +15,7 @@ chrome.runtime.onInstalled.addListener(()=>{
   nullish('nomix', false);
   nullish('down', true);
   nullish('nothanks', true);
+  nullish('noai', true);
   nullish('progresscolorchange', false);
   nullish('progresscolor', '#ff0033');
   nullish('progresscolorad', '#ffcc00');
